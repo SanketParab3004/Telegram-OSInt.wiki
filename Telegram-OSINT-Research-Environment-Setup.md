@@ -95,4 +95,4 @@ You will be prompted after each step to continue, restart, or exit.
 ---
 
 ## **Advanced Integration**  
-This project supports Elasticsearch and Kibana for advanced analysis and visualization of scraped data. For setup instructions, visit the [[Wiki Integration Guide](https://github.com/SanketParab3004/Telegram-OSInt/wiki)](https://github.com/SanketParab3004/Telegram-OSInt/wiki).
+This project supports Elasticsearch and Kibana for advanced analysis and visualization of scraped data. For setup instructions, visit the [[Wiki Integration Guide](https://github.com/SanketParab3004/Telegram-OSInt/wiki/Advanced-Integration:-Elasticsearch-and-Kibana-Setup).
