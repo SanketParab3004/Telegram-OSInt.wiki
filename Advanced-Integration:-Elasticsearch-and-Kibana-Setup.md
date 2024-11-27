@@ -89,6 +89,3 @@ The `scrape.py` script includes an option to export collected Telegram data to E
 - Leverage Kibana alerts to notify you of anomalies in real-time.  
 
 ---
-
-## **Next Steps**  
-For further customizations, such as integrating Elasticsearch with other tools or optimizing Kibana dashboards, refer to the [[Elasticsearch Documentation](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html)](https://www.elastic.co/guide/en/elasticsearch/reference/current/index.html) and [[Kibana Documentation](https://www.elastic.co/guide/en/kibana/current/index.html)](https://www.elastic.co/guide/en/kibana/current/index.html).
