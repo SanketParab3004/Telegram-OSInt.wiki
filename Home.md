@@ -76,4 +76,4 @@ An architecture diagram showcases the application's data flow, integrating Teleg
 
 ---
 
-For more information, refer to the [[Setup Development](https://github.com/SanketParab3004/Telegram-OSInt/wiki/Set-Up-Development-Environment)](#) or [[Advanced Analysis](https://chatgpt.com/c/67479a5f-9f68-800d-bde4-5e0531e5729f#)](#) pages.
+For more information, refer to the [[Setup Development](https://github.com/SanketParab3004/Telegram-OSInt/wiki/Set-Up-Development-Environment)] or [[Advanced Analysis](https://github.com/SanketParab3004/Telegram-OSInt/wiki/Advanced-Analysis] pages.
